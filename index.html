@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonel Esada - Professional Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #f4f7f6; }
+        .sidebar { background-color: #1e293b; }
+        .accent-border { border-left: 4px solid #3b82f6; }
+        @media print { .no-print { display: none; } }
+    </style>
+</head>
+<body class="p-4 md:p-10 text-slate-800">
+
+    <div class="max-w-5xl mx-auto mb-4 text-right no-print">
+        <button onclick="window.print()" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg shadow-lg transition">
+            <i class="fas fa-file-pdf mr-2"></i> Download / Print PDF
+        </button>
+    </div>
+
+    <div class="max-w-5xl mx-auto bg-white shadow-2xl rounded-lg overflow-hidden flex flex-col md:flex-row">
+        <aside class="sidebar text-white w-full md:w-1/3 p-8">
+            <div class="text-center mb-8">
+                <img src="jonel-portrait.jpg" alt="Jonel Esada" class="w-48 h-48 rounded-full border-4 border-blue-500 mx-auto object-cover shadow-lg mb-4">
+                <h1 class="text-2xl font-bold uppercase tracking-wider">Jonel Esada</h1>
+                <p class="text-blue-400 font-medium">AI-Certified Marketing Specialist</p>
+            </div>
+
+            <div class="space-y-6">
+                <section>
+                    <h3 class="text-blue-400 uppercase text-xs font-bold tracking-widest mb-3 italic">Contact</h3>
+                    <ul class="text-sm space-y-3">
+                        <li><i class="fas fa-envelope mr-3 text-blue-400"></i> nojadelpogz@gmail.com</li>
+                        <li><i class="fas fa-phone mr-3 text-blue-400"></i> +63 991-766-4092</li>
+                        <li><i class="fas fa-map-marker-alt mr-3 text-blue-400"></i> Davao City, PH</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3 class="text-blue-400 uppercase text-xs font-bold tracking-widest mb-3 italic">Core Skills</h3>
+                    <div class="flex flex-wrap gap-2 text-[10px]">
+                        <span class="bg-slate-700 px-2 py-1 rounded">Website Design</span>
+                        <span class="bg-slate-700 px-2 py-1 rounded">Automation</span>
+                        <span class="bg-slate-700 px-2 py-1 rounded">Email Marketing</span>
+                        <span class="bg-slate-700 px-2 py-1 rounded">SEO Strategy</span>
+                        <span class="bg-slate-700 px-2 py-1 rounded">CRM (GHL/Twilio)</span>
+                    </div>
+                </section>
+            </div>
+        </aside>
+
+        <main class="w-full md:w-2/3 p-8 md:p-12">
+            <section class="mb-10">
+                <h2 class="text-2xl font-bold text-slate-900 border-b-2 border-blue-500 inline-block mb-4">Professional Summary</h2>
+                <p class="text-slate-600 leading-relaxed text-sm">
+                    AI-driven Marketing Specialist with a focus on <strong>website design, email marketing, and automation</strong>. I bridge the gap between creative strategy and technical execution to help brands rank higher and convert leads faster.
+                </p>
+            </section>
+
+            <section class="mb-10">
+                <h2 class="text-2xl font-bold text-slate-900 border-b-2 border-blue-500 inline-block mb-6">Work Experience</h2>
+                <div class="accent-border pl-4 mb-8">
+                    <h3 class="text-lg font-bold">Krem Institute of Artificial Intelligence</h3>
+                    <p class="text-blue-600 text-sm mb-2">AI Marketing & Automation Specialist | 2024 - Present</p>
+                    <ul class="list-disc list-inside text-slate-600 text-sm space-y-1">
+                        <li>Designing high-conversion websites and landing pages.</li>
+                        <li>Architecting automated CRM and lead-nurturing workflows.</li>
+                        <li>Managing end-to-end email marketing campaigns and SEO.</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
